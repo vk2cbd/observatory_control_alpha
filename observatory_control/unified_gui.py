@@ -376,7 +376,7 @@ class ObservatoryControlApp(tk.Tk):
         source = self.sources.get(name)
         if not source:
             return "--"
-        lst = local_sidereal_time(self.site.longitude)
+        lst = local_sidereal_time(self.site.longitude, datetime.now(timezone.utc))
         ha = (lst - source.ra_hours + 12.0) % 24.0 - 12.0
         sign = "+" if ha >= 0 else "-"
         ha_abs = abs(ha)
@@ -451,4 +451,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
