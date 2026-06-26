@@ -1,0 +1,74 @@
+[site]
+latitude = -32.724000
+longitude = 152.130167
+selected_source = Virgo A
+track_interval_seconds = 2.0
+az_track_tolerance_degrees = 0.10
+el_track_tolerance_degrees = 0.10
+az_stop_tolerance_degrees = 0.10
+el_stop_tolerance_degrees = 0.10
+az_slow_speed = 20
+el_slow_speed = 20
+az_slow_threshold_degrees = 3.0
+el_slow_threshold_degrees = 3.0
+log_retention_days = 14
+log_level = INFO
+timeout_enabled = no
+timeout_minutes = 60.0
+timeout_action = disconnect
+
+[interferometer]
+settings_path = ~/.radio_interferometer_iota_settings.json
+
+[antenna:East]
+port = /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0
+baud = 9600
+open_delay = 8
+gui_speed = 40
+az_track_speed = 40
+el_track_speed = 40
+az_low_to_high_compensation = 0.200
+park_az = 355.000
+park_el = 80.000
+az_offset = 0.000000
+el_offset = 0.000000
+az_min = 270.000
+az_max = 265.000
+el_min = 0.000
+el_max = 87.000
+az_margin = 0.500
+el_margin = 0.500
+max_jog_seconds = 60.000
+poll_interval = 0.200
+
+[antenna:West]
+port = /dev/serial/by-id/usb-FTDI_FT232R_USB_UART_A5069RR4-if00-port0
+baud = 9600
+open_delay = 8
+gui_speed = 40
+az_track_speed = 40
+el_track_speed = 40
+az_low_to_high_compensation = 0.500
+park_az = 355.000
+park_el = 80.000
+az_offset = 0.000000
+el_offset = 0.000000
+az_min = 270.000
+az_max = 265.000
+el_min = 0.000
+el_max = 87.000
+az_margin = 0.500
+el_margin = 0.500
+max_jog_seconds = 60.000
+poll_interval = 0.200
+
+[source:Virgo A]
+ra_hours = 12.5137
+dec_degrees = 12.3911
+flux_4800_mhz = 0.0
+
+[source:Centaurus A]
+ra_hours = 13.4241
+dec_degrees = -43.02
+flux_4800_mhz = 650.0
+
